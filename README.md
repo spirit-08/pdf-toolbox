@@ -55,3 +55,13 @@ venv_pack\Scripts\python.exe -m PyInstaller PDFTool.spec --clean --noconfirm
 ### 第三方组件
 
 本项目依赖的第三方库各自遵循其原始开源协议（如 PyMuPDF、PyInstaller、pypdf、Pillow、rapidocr 等），完整清单见 `THIRD_PARTY_LICENSES.md`。若你将本程序打包为可执行文件对外分发，请自行遵守相应上游组件（特别是 AGPL/GPL 类）的许可要求。
+
+### 关于 PyMuPDF（AGPL-3.0）的说明
+
+本项目使用 PyMuPDF 进行 PDF 渲染与页面处理，该库采用 **AGPL-3.0 / 商业双许可**。为免误会，边界说明如下：
+
+- **个人使用、分享源码**：没有问题。本项目只是调用该库的功能，并未复制或修改其代码；各依赖按其各自的协议独立生效。
+- **打包成 exe 大规模对外发布或商业收费**：需注意 AGPL 义务——通常要一并提供完整对应源码，并允许接收者继续修改与再分发。
+- 若希望不受此约束地商业分发，可行路径：把本项目整体改用 AGPL-3.0 授权、向 Artifex 购买 PyMuPDF 商业许可，或改用 MIT/BSD 类的 PDF 库。
+
+本项目为个人学习娱乐之作，以上内容仅供对外分发时参考。
