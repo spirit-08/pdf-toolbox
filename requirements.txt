@@ -1,0 +1,12 @@
+pypdf
+pymupdf
+Pillow
+pywin32
+markdown
+python-docx
+python-pptx
+openpyxl
+xlrd
+markdownify
+rapidocr>=3.10
+onnxruntime

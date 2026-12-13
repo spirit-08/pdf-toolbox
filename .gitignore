@@ -1,0 +1,27 @@
+# ===== 运行环境 / 虚拟环境（体积大，且可用 requirements.txt 重建） =====
+venv_pack/
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== 打包产物（含 >100MB 的 exe/rar，GitHub 拒收，且可由 spec 重建） =====
+dist/
+build/
+*.spec.bak
+
+# ===== 临时 / 诊断脚本与日志 =====
+_*.py
+_*.log
+*.tmp
+
+# ===== 系统文件 =====
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# ===== AI 工具私有数据 / 旧版空说明 =====
+.workbuddy-ai/
+README.md.txt
