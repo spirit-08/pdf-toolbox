@@ -42,6 +42,16 @@ venv_pack\Scripts\python.exe -m PyInstaller PDFTool.spec --clean --noconfirm
 
 ## 依赖
 
-详见 `requirements.txt`。主要依赖：pymupdf、pypdf、Pillow、python-docx、python-pptx、openpyxl、rapidocr、onnxruntime 等。
+详见 `requirements.txt`。主要依赖：pymupdf、pypdf、Pillow、python-docx、python-pptx、openpyxl、rapidocr、onnxruntime 等。本项目使用的第三方库及其开源协议清单见 `THIRD_PARTY_LICENSES.md`。
 
-第三方许可见 `THIRD_PARTY_LICENSES.md`。
+## 许可（License）
+
+本项目采用 **MIT License** 开源，详见根目录的 `LICENSE` 文件。你可以自由使用、复制、修改、合并、发布、分发、再授权和/或出售本软件的副本，但须保留版权声明和许可文本。
+
+### 免责声明
+
+本软件按"**原样**"（AS IS）提供，不提供任何明示或暗示的保证，包括但不限于适销性、特定用途适用性和不侵权的保证。在任何情况下，作者或版权持有人均不对因使用本软件或与之相关的任何索赔、损害或其他责任负责。
+
+### 第三方组件
+
+本项目依赖的第三方库各自遵循其原始开源协议（如 PyMuPDF、PyInstaller、pypdf、Pillow、rapidocr 等），完整清单见 `THIRD_PARTY_LICENSES.md`。若你将本程序打包为可执行文件对外分发，请自行遵守相应上游组件（特别是 AGPL/GPL 类）的许可要求。
